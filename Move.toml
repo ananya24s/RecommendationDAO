@@ -1,0 +1,16 @@
+[package]
+name = "heylol"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule= "0xdce758b365f5ca08a77d2732ba610db3528f8c59b5026dc9fb03b1bf89ba36e0"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
